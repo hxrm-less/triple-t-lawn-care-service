@@ -1,0 +1,47 @@
+[
+  {
+    "img": "hero.webp",
+    "source_file": "b2/imgs/triple-t-lawn-care-service/5.jpg",
+    "width": 1400,
+    "quality": 72,
+    "alt": "Raised stone block planter filled with mums in yellow, orange, white and red beside a parking lot",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-1.webp",
+    "source_file": "b2/imgs/triple-t-lawn-care-service/2.jpg",
+    "width": 640,
+    "quality": 72,
+    "alt": "Bright green mowed lawn with stripes in front of a brick house with shrubs and trees",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-2.webp",
+    "source_file": "b2/imgs/triple-t-lawn-care-service/6.jpg",
+    "width": 640,
+    "quality": 72,
+    "alt": "Low view across thick grass toward a person on a red riding mower in front of a house",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-3.webp",
+    "source_file": "b2/imgs/triple-t-lawn-care-service/7.jpg",
+    "width": 640,
+    "quality": 72,
+    "alt": "Mowed lawn with straight stripes leading to rounded shrubs and a brick building",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-4.webp",
+    "source_file": "b2/imgs/triple-t-lawn-care-service/3.jpg",
+    "width": 640,
+    "quality": 72,
+    "alt": "Striped mowed lawn sloping up to a gray house with a long porch, under a blue sky",
+    "by_owner": null,
+    "author": ""
+  }
+]
